@@ -1,0 +1,13 @@
+numpy
+pandas
+scikit-learn
+matplotlib
+seaborn
+tensorflow>=2.10
+tqdm
+sentencepiece
+gradio
+nltk
+imblearn
+streamlit>=1.0.0
+openpyxl>=3.0.0
